@@ -18,7 +18,7 @@
   - [Application](https://github.com/scootrio/scootr/wiki/API-Application)
   - [External Event](https://github.com/scootrio/scootr/wiki/API-External-Event)
   - [Compute](https://github.com/scootrio/scootr/wiki/API-Compute)
-  - [Storage] (https://github.com/scootrio/scootr/wiki/API-Storage)
+  - [Storage](https://github.com/scootrio/scootr/wiki/API-Storage)
   - [Internal Event](https://github.com/scootrio/scootr/wiki/API-Internal-Event)
   - [Trigger](https://github.com/scootrio/scootr/wiki/API-Trigger)
   - [Reference](https://github.com/scootrio/scootr/wiki/API-Reference)
