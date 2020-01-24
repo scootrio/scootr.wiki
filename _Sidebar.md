@@ -1,11 +1,11 @@
-- Home
-- Documentation
+- [Home](https://github.com/scootrio/scootr/wiki/Home)
+- [Documentation](https://github.com/scootrio/scootr/wiki/Documentation)
   - [Applications](https://github.com/scootrio/scootr/wiki/Applications)
   - [Events](https://github.com/scootrio/scootr/wiki/Events)
     - [External Events](https://github.com/scootrio/scootr/wiki/External-Events)
     - [Internal Events](https://github.com/scootrio/scootr/wiki/Internal-Events)
     - [Event Types](https://github.com/scootrio/scootr/wiki/Event-Types)
-      - [HTTP](https://github.com/scootrio/scootr/wiki/Event-Types-HTTP
+      - [HTTP](https://github.com/scootrio/scootr/wiki/Event-Types-HTTP)
       - [Topic](https://github.com/scootrio/scootr/wiki/Event-Types-Topic)
   - [Compute Resources](https://github.com/scootrio/scootr/wiki/Compute-Resources)
   - [Storage Resources](https://github.com/scootrio/scootr/wiki/Storage-Resources)
