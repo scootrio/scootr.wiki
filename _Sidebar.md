@@ -1,25 +1,25 @@
 - Home
 - Documentation
-  - Applications
-  - Events
-    - External Events
-    - Internal Events
-    - Event Types
-      - HTTP
-      - Topic
-  - Compute Resources
-  - Storage Resources
-    - Storage Types
-      - Key-Value
-  - Triggers
-  - References
-    - Action Types
-- API
-  - Application
-  - External Event
-  - Compute
-  - Storage
-  - Internal Event
-  - Trigger
-  - Reference
-  - Types
+  - [Applications](https://github.com/scootrio/scootr/wiki/Applications)
+  - [Events](https://github.com/scootrio/scootr/wiki/Events)
+    - [External Events](https://github.com/scootrio/scootr/wiki/External-Events)
+    - [Internal Events](https://github.com/scootrio/scootr/wiki/Internal-Events)
+    - [Event Types](https://github.com/scootrio/scootr/wiki/Event-Types)
+      - [HTTP](https://github.com/scootrio/scootr/wiki/Event-Types-HTTP
+      - [Topic](https://github.com/scootrio/scootr/wiki/Event-Types-Topic)
+  - [Compute Resources](https://github.com/scootrio/scootr/wiki/Compute-Resources)
+  - [Storage Resources](https://github.com/scootrio/scootr/wiki/Storage-Resources)
+    - [Storage Types](https://github.com/scootrio/scootr/wiki/Storage-Types)
+      - [Key-Value](https://github.com/scootrio/scootr/wiki/Storage-Types-Key-Value)
+  - [Triggers](https://github.com/scootrio/scootr/wiki/Triggers)
+  - [References](https://github.com/scootrio/scootr/wiki/References)
+    - [Action Types](https://github.com/scootrio/scootr/wiki/Action-Types)
+- [API](https://github.com/scootrio/scootr/wiki/API)
+  - [Application](https://github.com/scootrio/scootr/wiki/API-Application)
+  - [External Event](https://github.com/scootrio/scootr/wiki/API-External-Event)
+  - [Compute](https://github.com/scootrio/scootr/wiki/API-Compute)
+  - [Storage] (https://github.com/scootrio/scootr/wiki/API-Storage)
+  - [Internal Event](https://github.com/scootrio/scootr/wiki/API-Internal-Event)
+  - [Trigger](https://github.com/scootrio/scootr/wiki/API-Trigger)
+  - [Reference](https://github.com/scootrio/scootr/wiki/API-Reference)
+  - [Types](https://github.com/scootrio/scootr/wiki/API-Types)
