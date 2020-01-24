@@ -1,5 +1,19 @@
 - Home
 - Documentation
+  - Applications
+  - Events
+    - External Events
+    - Internal Events
+    - Event Types
+      - HTTP
+      - Topic
+  - Compute Resources
+  - Storage Resources
+    - Storage Types
+      - Key-Value
+  - Triggers
+  - References
+    - Action Types
 - API
   - Application
   - External Event
